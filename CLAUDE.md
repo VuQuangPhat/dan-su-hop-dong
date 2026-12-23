@@ -17,4 +17,5 @@ Trang học cụm Dân sự – hợp đồng (5 môn: BLDS ds-01, Pháp luật 
 - Sửa CSS phải kiểm tra lại toàn trang ở 360, 768, 1440, 2560 px.
 
 ## Lỗi đã gặp
-- 2026-12-22: chưa kiểm được độ rộng 360/768/1440/2560 bằng trình duyệt thật (máy dựng không tải được Chromium); đã chạy thử script bằng jsdom: không lỗi, không liên kết nội bộ hỏng. Cần kiểm lại khi đưa lên GitHub Pages.
+- 2026-12-22/23: kiểm trên Chrome thật bằng iframe cùng nguồn ở 360, 768, 1440, 2560 px (mở hết mục): không tràn ngang, không chữ bị cắt. Bảng suy luận lúc đầu thiếu nhãn cột khi xem điện thoại (ô `td` phải có `data-l`); đã thêm.
+- 2026-12-23: Sheet HT-006 mở chia sẻ "Bất kỳ ai có đường liên kết – Người xem"; trang báo "đọc trực tiếp từ Google Sheet". Nếu trang lại hiện "bản lưu" thì kiểm quyền chia sẻ Sheet trước.
