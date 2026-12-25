@@ -8,10 +8,11 @@ Trang học cụm Dân sự – hợp đồng (5 môn: BLDS ds-01, Pháp luật 
 ## Quy tắc
 - Sửa nội dung ở Sheet, không sửa cứng trong `index.html`.
 - Trang đọc Sheet qua gviz CSV (Sheet phải để "Bất kỳ ai có đường liên kết – Người xem"); không đọc được thì dùng bản lưu nhúng trong `<script id="snap">`. Bản lưu dựng lại bằng cách xuất 4 tab và nhúng (ngày ở khóa `ngay`).
-- Toàn bộ phần đọc Sheet nằm trong hàm `docDuLieu()` (hằng `SHEET_ID`, `TABS`). Khi có bộ đọc chung (LT-09), chỉ thay hàm này; `render()` nhận `{muc, nd, cs, sl}`.
+- Phần đọc Sheet dùng bộ đọc chung (LT-09, 25/12/2026): `/Ky-nang-lap-luan-phap-ly/bo-doc/bo-doc.js` (xem CLAUDE.md repo Ky-nang-lap-luan-phap-ly). Trang chỉ khai `SHEET_ID`, `CUM='DS'`, `TABS`; `render()` nhận `{muc, nd, cs, sl}`. Không chép lại hàm đọc vào trang.
+- Liên kết sâu: `#mã nhóm`, `#mã mục`, `#ND-…`, `#CS-…`, `#SL-…`. Kiểm liên kết gãy: mở trang với `?kiem=1`.
 - Nhãn tầng Biết/Hiểu/Vận dụng và nút lọc chỉ tính các mục lớp 4 (Kiến thức). Bảng thuật ngữ ở lớp 0.
 - Mục không có dòng NOI_DUNG thì không hiện (vd nguon, nhat-ky lúc chưa có nội dung).
-- Cột `lien_quan` chỉ nhận mã nhóm có trên trang này; mã lạ bị bỏ qua. Liên kết sang cụm khác ghi trong chữ dạng DNTM:mã.
+- Cột `lien_quan` chỉ nhận mã nhóm có trên trang này; mã lạ bị bỏ qua (đoạn kiểm `?kiem=1` liệt kê). Liên kết sang cụm khác ghi trong chữ dạng DNTM:mã; bộ đọc chung tự biến thành liên kết sang trang cụm đó.
 - Mỗi căn cứ gắn nhãn "quy định rõ" / "quan điểm hoặc thực tiễn áp dụng" / "chưa xác minh"; cột ma_aqua hiện ở bảng căn cứ.
 - Câu hỏi giảng viên giữ nguyên văn.
 - Sửa CSS phải kiểm tra lại toàn trang ở 360, 768, 1440, 2560 px.
